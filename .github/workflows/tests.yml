@@ -12,7 +12,7 @@ on:
         description: 'Node version'
         required: false
         type: string
-        default: '24'
+        default: '26'
       lfs:
         description: 'Checkout Git LFS objects'
         required: false

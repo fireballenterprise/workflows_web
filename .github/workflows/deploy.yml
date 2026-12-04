@@ -33,7 +33,7 @@ on:
         description: 'Node version'
         required: false
         type: string
-        default: '24'
+        default: '26'
       aws_region:
         description: 'AWS region'
         required: false
