@@ -17,7 +17,7 @@ on:
       node_version:
         required: false
         type: string
-        default: '24'
+        default: '26'
       aws_region:
         required: false
         type: string
